@@ -54,6 +54,10 @@ The research topics are listed in alphabetical order.
 
 
 ### AI for Science         
+* **MassNet: Billion-Scale AI-Ready Mass Spectral Corpus Empowering Scalable Deep Learning in Proteomics**  
+  Jun A#, Xiang Zhang#, Xiaofan Zhang#, Jiaqi Wei#, Te Zhang, Yamin Deng, Pu Liu, Zongxiang Nie, Yiwen Yu, Yi Chen, **Nanqing Dong**, Zhiqiang Gao†, Siqi Sun†, Tiannan Guo†.   
+  Nature Methods, 2026.  
+
 * **EssTFNet: Integration of Adaptive Time-Frequency and DNA Language Models for Interpretable Human Essential Gene Prediction**  
   Dongxin Ye, Shishi Yuan, Wei Su, Hongqi Zhang, Rui Li, Yechen Qi, Hao Lin†, **Nanqing Dong†**, Yanting Jin†.  
   Briefings in Bioinformatics, 2026. [[<span style="color:blue">Link</span>]](https://doi.org/10.1093/bib/bbag349)     
@@ -122,12 +126,7 @@ The research topics are listed in alphabetical order.
 
 
 ## Conference Papers  
-The research topics are listed in alphabetical order.   
-
-### AI for Engineering  
-* **Towards Efficient and Intelligent Laser Weeding: Method and Dataset for Weed Stem Detection**  
-  Dingning Liu#，Jinzhe Li#，Haoyang Su#，Bei Cui†, Zhihui Wang, Qingbo Yuan, Wanli Ouyang, **Nanqing Dong†**   
-  AAAI Conference on Artificial Intelligence (AAAI), 2025.  [[<span style="color:blue">Link</span>]](https://ojs.aaai.org/index.php/AAAI/article/view/35040)    
+The research topics are listed in alphabetical order.
 
 ### AI for Medicine
 * **Learning Underrepresented Classes from Decentralized Partially Labeled Medical Images**  
@@ -152,13 +151,7 @@ The research topics are listed in alphabetical order.
 
 
 ### AI for Science  
-* **MassNet: Billion-Scale AI-Ready Mass Spectral Corpus Empowering Scalable Deep Learning in Proteomics**  
-  Jun A#, Xiang Zhang#, Xiaofan Zhang#, Jiaqi Wei#, Te Zhang, Yamin Deng, Pu Liu, Zongxiang Nie, Yiwen Yu, Yi Chen, **Nanqing Dong**, Zhiqiang Gao†, Siqi Sun†, Tiannan Guo†.   
-  Nature Methods, 2026.  
 
-* **Segmentation with Explicit Uncertainty: Toward X-ray CT-Based Phenotyping of Living Soybean Seed Growth for Precision Breeding**   
-  Weizhen Liu, Chang Chi, Chang Liu, Shilin Chen, Yihao Fan, Jiayu Tan, Haoyang Su, Xiaohui Yuan, Weijuan Hu†, **Nanqing Dong†**.   
-  ACM International Conference on Multimedia (ACM MM), 2026.  
 
 * **ViroBench: Benchmarking Nucleotide Foundation Models on Viral Genomics Tasks**      
   Dongxin Ye#, Fang Hu#, Han Hu#, Shu Hu, Yang Tan, Wanli Ouyang, Stan Z. Li, Jie Cui, **Nanqing Dong†**  
@@ -218,9 +211,21 @@ The research topics are listed in alphabetical order.
 
 
 ### Computer Vision     
+* **Where Locality Fails: Adaptive Correction of Weak Boundary Support for Boundary-Aware Mycelium Segmentation**  
+  Qianguang Yuan, Weizhen Liu†, Yunfei Liu, Xiaohui Yuan, Bolong Zheng, **Nanqing Dong†**.   
+  AAAI Conference on Artificial Intelligence (AAAI), 2027.   
+
+* **Segmentation with Explicit Uncertainty: Toward X-ray CT-Based Phenotyping of Living Soybean Seed Growth for Precision Breeding**   
+  Weizhen Liu, Chang Chi, Chang Liu, Shilin Chen, Yihao Fan, Jiayu Tan, Haoyang Su, Xiaohui Yuan, Weijuan Hu†, **Nanqing Dong†**.   
+  ACM International Conference on Multimedia (ACM MM), 2026.  
+
 * **Evidence Matters: Mycelium Boundary-Aware Segmentation via Evidential Adaptive Constraint and Guidance**  
   Qianguang Yuan, Yunfei Liu, Chang Chi, Xiaohui Yuan, Bolong Zheng, Weizhen Liu†, **Nanqing Dong†**.  
-  ACM International Conference on Multimedia (ACM MM), 2026.
+  ACM International Conference on Multimedia (ACM MM), 2026.  
+
+* **Towards Efficient and Intelligent Laser Weeding: Method and Dataset for Weed Stem Detection**  
+  Dingning Liu#，Jinzhe Li#，Haoyang Su#，Bei Cui†, Zhihui Wang, Qingbo Yuan, Wanli Ouyang, **Nanqing Dong†**   
+  AAAI Conference on Artificial Intelligence (AAAI), 2025.  [[<span style="color:blue">Link</span>]](https://ojs.aaai.org/index.php/AAAI/article/view/35040)    
   
 ### Machine Learning   
 * **MEMTS: Internalizing Domain Knowledge via Parameterized Memory for Retrieval-Free Domain Adaptation of Time Series Foundation Models**  
